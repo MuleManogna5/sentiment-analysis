@@ -1,0 +1,28 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+	<meta charset="UTF-8"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+	<title>Sentiment Analysis</title> 
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="styles.css" /> 
+</head> 
+
+<body> 
+	<div> 
+		<form onsubmit="analyzeSentiment(event)"> 
+			<h1>GeeksforGeeks Sentiment Analyser</h1> 
+			<textarea id="content"
+					placeholder="Type the text here to analyze sentiments!"> 
+			</textarea> 
+			<br/> 
+			<input type="submit" /> 
+
+			<div id="resultStyle"> Tone of speech: <br><span id="result"></span></div> 
+		</form> 
+	</div> 
+
+	<script src="scripts.js"></script> 
+</body> 
+</html>
